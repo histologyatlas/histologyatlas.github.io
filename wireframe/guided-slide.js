@@ -21,6 +21,11 @@ window.GuidedSlide = (() => {
     return { ...e, box: [x, y, Math.max(...xs) - x, Math.max(...ys) - y] }; };
   const spots = r => [{ box: r.box, outline: r.outline, marker: r.marker, angle: r.angle }, ...(r.examples || [])].map(mark);
   const exs = r => spots(r).filter(Boolean);
+  // a term whose example is ALL draws every marked spot of its structure at once (Dr. Maykovich, Dec 24, 2026: "have all
+  // secondary lymphoid nodules appear"). 999 because the database keeps a term's example as a whole number up to 999.
+  const ALL = 999;
+  const ring = ([x, y, w, h]) => Array.from({ length: 24 }, (_, i) => { const a = i / 12 * Math.PI; return [x + w / 2 * (1 + Math.cos(a)), y + h / 2 * (1 + Math.sin(a))]; });
+  const every = r => mark({ marker: 'outline', outline: exs(r).flatMap(e => e.outline && e.marker !== 'line' ? e.outline : [ring(e.box)]) });
   // what a term points at, before drawing: 'ok', 'example' (its example is not marked; it falls back to another spot),
   // 'unmarked' (the structure has no marked spot: students see plain text), 'missing' (no such structure on the slide),
   // 'unplaced' (an arrow with no point)
@@ -28,7 +33,7 @@ window.GuidedSlide = (() => {
     if (!t.region) return Array.isArray(t.point) && t.point.length === 2 ? 'ok' : 'unplaced';
     const r = regions(s).find(g => g.id === t.region); if (!r) return 'missing';
     const S = spots(r); if (!S.some(Boolean)) return 'unmarked';
-    return S[t.example | 0] ? 'ok' : 'example';
+    return t.example === ALL || S[t.example | 0] ? 'ok' : 'example';
   }
   const regions = s => ((s && s.regions) || []).filter(r => r && r.visible !== false);
   const styleOf = r => r && r.style && typeof r.style === 'object' && Object.keys(r.style).length ? r.style : null;
@@ -45,9 +50,9 @@ window.GuidedSlide = (() => {
     if (t.region) {
       // the chosen example, else the structure's own spot, else its first marked one (#116 follow-up)
       const r = regions(s).find(g => g.id === t.region), S = r ? spots(r) : [];
-      const i = S[t.example | 0] ? t.example | 0 : S[0] ? 0 : S.findIndex(Boolean), ex = i >= 0 ? S[i] : null;
+      const all = t.example === ALL, i = !all && S[t.example | 0] ? t.example | 0 : S[0] ? 0 : S.findIndex(Boolean), ex = i < 0 ? null : all ? every(r) : S[i];
       o.status = check(s, t);
-      if (r && ex) Object.assign(o, { region: r, ex, exIndex: i, color: colorOf(s, r), style: styleOf(r), label: o.label || r.label || r.id, ok: true });
+      if (r && ex) Object.assign(o, { region: r, ex, all, exIndex: i, color: colorOf(s, r), style: styleOf(r), label: o.label || r.label || r.id, ok: true });
     } else if (o.point) Object.assign(o, { color: ARROW, show: 'arrow', ok: true });
     if (!o.status) o.status = o.ok ? 'ok' : 'unplaced';
     return o;
@@ -183,6 +188,7 @@ window.GuidedSlide = (() => {
     // view, and one that runs through the whole slide (marrow, a capsule) is shown close up at its edge nearest the middle.
     function frame(t){
       const vp = osd.viewport, cs = vp.getContainerSize(), ar = cs.x / cs.y, home = homeRect(), sharp = cs.x / (2.5 * W);   // never past 2.5 times the scan
+      if (t.all) return home;   // every copy at once: the whole slide, so none is out of sight
       const wide = r => Math.max(r.width, r.height * ar);
       let ex = t.ex || { box: [t.point[0], t.point[1], 0, 0] }, b = vpRect(ex.box);
       if (wide(b) > home.width * 0.25 && ex.outline && ex.outline.length > 1) {   // many pieces: the biggest one and the pieces beside it stand for them
@@ -224,7 +230,7 @@ window.GuidedSlide = (() => {
     }
 
     // ---- drawing: pinned terms, the hovered one, Highlight all or the self-test, and structures picked in the drawer ----
-    const sig = t => t.region ? `r:${t.region.id}:${t.exIndex}:${t.show}` : `p:${t.point}`;
+    const sig = t => t.region ? `r:${t.region.id}:${t.all ? 'all' : t.exIndex}:${t.show}` : `p:${t.point}`;
     function onSlide(){   // every usable term of the slide on screen, one per target (the same structure in two sections counts once)
       const seen = new Map(); terms.forEach(t => { if (t.ok && t.slide === slide && !seen.has(sig(t))) seen.set(sig(t), t); });
       return [...seen.values()];
@@ -443,5 +449,5 @@ window.GuidedSlide = (() => {
     root.querySelectorAll('.rt-term.gs-off[data-gs-why]').forEach(s => { s.classList.add('gs-staffnote');
       s.title = s.dataset.gsWhy === 'unmarked' ? 'Not marked on this slide yet' : 'This structure is not on this slide'; });
   }
-  return { viewer, section, review, resolve, check, labels, exs, spots, regions, autoAngle, staffNotes };
+  return { ALL, viewer, section, review, resolve, check, labels, exs, spots, regions, autoAngle, staffNotes };
 })();

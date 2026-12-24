@@ -47,26 +47,53 @@ window.ModuleRender = (() => {
   // Caleb, Dec 21, 2026: a picture whose parts name themselves. A picture step whose picture lives in the repo (images/...) may have a
   // file beside it, <name>.hotspots.json: { "parts": [{ "box": [x, y, w, h] as fractions of the picture, "label", "text" }] }.
   // Pointing at (or tabbing to) a part shows its name and a line about it; Show all names labels every part.
+  // A part may carry "outline": [[x, y], ...] (fractions of the picture) when a box does not fit it, such as a long vessel.
+  // "hint" is the line above the picture. "steps": [{ "title", "text", "view": [x, y, w, h] }] walks through the picture one part
+  // at a time, zoomed in, with its own instruction (Dr. Maykovich, Dec 24, 2026: stepwise, and say to hover over the images).
   async function wireHotspots(root, d){
     const u = String(d.url || ''); if (!/^images\/.+\.(png|jpe?g|webp)$/i.test(u)) return;
-    let hs; try { const r = await fetch('../' + u.replace(/\.[a-z]+$/i, '.hotspots.json'), { cache: 'no-cache' }); if (!r.ok) return; hs = ((await r.json()).parts || []).filter(h => Array.isArray(h.box) && h.box.length === 4); } catch (e) { return; }
+    let hs, J; try { const r = await fetch('../' + u.replace(/\.[a-z]+$/i, '.hotspots.json'), { cache: 'no-cache' }); if (!r.ok) return; J = await r.json(); hs = (J.parts || []).filter(h => Array.isArray(h.box) && h.box.length === 4); } catch (e) { return; }
     const fig = root.querySelector('.box figure'); if (!hs.length || !fig || !fig.isConnected) return;
     const im = fig.querySelector('img'), cap = fig.querySelector('figcaption');
-    const el = document.createElement('div'); el.className = 'hsfig';
-    el.innerHTML = `<div class="hs-tools"><span class="note">Point at a cell to see what it is.</span><button type="button" class="btn hs-all" aria-pressed="false">Show all names</button></div>
-      <div class="hs-wrap"><img src="${E(im.getAttribute('src'))}" alt="${E(im.alt)}">${hs.map((h, i) => { const [x, y, w, hh] = h.box.map(Number);
-        return `<button type="button" class="hs${hs.findIndex(g => g.label === h.label) < i ? ' hs-dup' : ''}" data-i="${i}" style="left:${x * 100}%;top:${y * 100}%;width:${w * 100}%;height:${hh * 100}%" aria-label="${E(h.label)}"><span class="hs-name">${E(h.label)}</span></button>`; }).join('')}
-      <div class="hs-card" hidden></div></div>${cap ? `<p class="hs-cap">${cap.innerHTML}</p>` : ''}`;
+    const SP = (J.steps || []).filter(s => Array.isArray(s.view) && s.view.length === 4), poly = hs.map((h, i) => [h.outline, i]).filter(([o]) => Array.isArray(o) && o.length > 2);
+    const el = document.createElement('div'); el.className = 'hsfig' + (SP.length ? ' hs-stepped' : '');
+    el.innerHTML = `${SP.length ? `<div class="hs-steps" role="group" aria-label="Parts of this picture">${SP.map((s, i) => `<button type="button" data-s="${i}"><i>${i + 1}</i>${E(s.title)}</button>`).join('')}<button type="button" data-s="-1">Whole picture</button></div>` : ''}
+      <div class="hs-tools"><span class="note hs-say" aria-live="polite">${E(J.hint || 'Point at a cell to see what it is.')}</span><button type="button" class="btn hs-all" aria-pressed="false">Show all names</button></div>
+      <div class="hs-wrap"><div class="hs-in"><img src="${E(im.getAttribute('src'))}" alt="${E(im.alt)}">${hs.map((h, i) => { const [x, y, w, hh] = h.box.map(Number);
+        return `<button type="button" class="hs${hs.findIndex(g => g.label === h.label) < i ? ' hs-dup' : ''}${h.outline ? ' hs-line' : ''}" data-i="${i}" style="left:${x * 100}%;top:${y * 100}%;width:${w * 100}%;height:${hh * 100}%" aria-label="${E(h.label)}"><span class="hs-name">${E(h.label)}</span></button>`; }).join('')}
+      ${poly.length ? `<svg class="hs-polys" viewBox="0 0 1 1" preserveAspectRatio="none" aria-hidden="true">${poly.map(([o, i]) => `<polygon data-i="${i}" points="${o.map(p => p.map(Number).join(',')).join(' ')}"/>`).join('')}</svg>` : ''}${SP.length ? '<div class="hs-spot"></div>' : ''}</div><div class="hs-card" hidden></div></div>${cap ? `<p class="hs-cap">${cap.innerHTML}</p>` : ''}`;
     fig.replaceWith(el);
     const wrap = el.querySelector('.hs-wrap'), card = wrap.querySelector('.hs-card');
-    const show = b => { const h = hs[+b.dataset.i]; wrap.querySelectorAll('.hs.on').forEach(x => x.classList.remove('on')); b.classList.add('on');
+    const off = () => wrap.querySelectorAll('.hs.on, polygon.on').forEach(x => x.classList.remove('on'));
+    const show = b => { const h = hs[+b.dataset.i], pg = wrap.querySelector(`polygon[data-i="${b.dataset.i}"]`); off(); b.classList.add('on'); if (pg) pg.classList.add('on');
       card.innerHTML = `<b>${E(h.label)}</b>${h.text ? `<p>${E(h.text)}</p>` : ''}`; card.hidden = false;
       const r = b.getBoundingClientRect(), wr = wrap.getBoundingClientRect(), right = r.right - wr.left + 268 < wr.width;
       Object.assign(card.style, { left: (right ? r.right - wr.left + 8 : Math.max(r.left - wr.left - 268, 4)) + 'px', top: Math.max(Math.min(r.top - wr.top, wr.height - 120), 4) + 'px' }); };
-    const hide = () => { card.hidden = true; wrap.querySelectorAll('.hs.on').forEach(x => x.classList.remove('on')); };
+    const hide = () => { card.hidden = true; off(); };
     wrap.querySelectorAll('.hs').forEach(b => { b.onmouseenter = () => show(b); b.onfocus = () => show(b); b.onclick = () => show(b); b.onmouseleave = hide; b.onblur = hide; });
+    wrap.querySelectorAll('polygon').forEach(g => { const b = wrap.querySelector(`.hs[data-i="${g.dataset.i}"]`); g.onmouseenter = g.onclick = () => show(b); g.onmouseleave = hide; });
     const all = el.querySelector('.hs-all'); all.onclick = () => { const on = all.getAttribute('aria-pressed') !== 'true'; all.setAttribute('aria-pressed', String(on));
       all.textContent = on ? 'Hide names' : 'Show all names'; wrap.classList.toggle('hs-named', on); };
+    if (!SP.length) return;
+    // one part at a time: the picture slides and grows until that part fills the frame, and the rest fades back
+    const box = wrap.querySelector('.hs-in'), spot = wrap.querySelector('.hs-spot'), say = el.querySelector('.hs-say'), pic = wrap.querySelector('img'); let at = 0;
+    const nx = document.createElement('button'); nx.type = 'button'; nx.className = 'btn hs-next'; all.before(nx); nx.onclick = () => go(at + 1);
+    const place = () => { const w = wrap.clientWidth; if (!w || !pic.naturalWidth) return; const v = at < 0 ? [0, 0, 1, 1] : SP[at].view, iw = pic.naturalWidth, ih = pic.naturalHeight;
+      const top = wrap.getBoundingClientRect().top + scrollY, room = Math.max(300, innerHeight - top - 130), h = Math.min(Math.max(room, Math.min(w * v[3] * ih / (v[2] * iw), 640)), w * 1.1, 760);   // a wide part fills the width, even if the page then scrolls a little
+      wrap.style.height = h + 'px';
+      const k = Math.min(w / (v[2] * iw), h / (v[3] * ih)) * 0.98, W = iw * k, H = ih * k;
+      Object.assign(box.style, { width: W + 'px', height: H + 'px', left: w / 2 - (v[0] + v[2] / 2) * W + 'px', top: h / 2 - (v[1] + v[3] / 2) * H + 'px' }); };
+    function go(i){ at = i >= SP.length ? -1 : i; hide(); const s = SP[at], seen = new Set();
+      el.querySelectorAll('.hs-steps button').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.s === at)));
+      say.textContent = s ? s.text : J.hint || 'Hover over the picture to see each part named.'; nx.hidden = !SP[at + 1] || at < 0; if (!nx.hidden) nx.textContent = 'Next: ' + SP[at + 1].title;
+      spot.hidden = !s; if (s) Object.assign(spot.style, { left: s.view[0] * 100 + '%', top: s.view[1] * 100 + '%', width: s.view[2] * 100 + '%', height: s.view[3] * 100 + '%' });
+      wrap.querySelectorAll('.hs').forEach(b => { const h = hs[+b.dataset.i], [x, y, w, q] = h.box, cx = x + w / 2, cy = y + q / 2, v = s && s.view, inn = !v || (cx > v[0] && cx < v[0] + v[2] && cy > v[1] && cy < v[1] + v[3]);
+        b.hidden = !inn; b.classList.toggle('hs-dup', inn && seen.has(h.label)); if (inn) seen.add(h.label);
+        const g = wrap.querySelector(`polygon[data-i="${b.dataset.i}"]`); if (g) g.style.display = inn ? '' : 'none'; });
+      place(); }
+    el.querySelectorAll('.hs-steps button').forEach(b => b.onclick = () => go(+b.dataset.s));
+    const ready = () => { go(0); let w0 = 0; new ResizeObserver(() => { if (el.clientWidth !== w0) { w0 = el.clientWidth; place(); } }).observe(el); };
+    if (pic.naturalWidth) ready(); else pic.addEventListener('load', ready, { once: true });
   }
   // Caleb, Dec 21, 2026: look-alikes as real cells, one pair at a time, so the step is not a wall of pictures. Written in the reading's
   // rich text as Look-alike callouts (<aside data-kind="lookalike">: a heading, two pictures, what tells them apart); with two or more

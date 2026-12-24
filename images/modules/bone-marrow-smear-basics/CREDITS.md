@@ -2,6 +2,7 @@
 
 Photos are cut from CMSRU Aperio slides (internal use; CMSRU Aperio, internal use only) from faculty-checked region boxes: the bone marrow smear slide 2 (heme-marrow-smear-aperio2) and, where marked, the blood smear (heme-blood-smear-aperio), both scanned at the same magnification.
 
+- blood-lines.jpg: Drawn for the Histology Atlas (tools/images/blood_lines_diagram.py), original drawing; the photos under the drawn cells are CMSRU Aperio bone marrow smear 2 and blood smear (internal use). Hover names and steps in blood-lines.hotspots.json.
 - cell-band.jpg: CMSRU Aperio bone marrow smear 2 (internal use).
 - cell-basoe.jpg: CMSRU Aperio bone marrow smear 2 (internal use).
 - cell-blood-baso.jpg: CMSRU Aperio blood smear (internal use).

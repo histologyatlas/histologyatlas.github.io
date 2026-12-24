@@ -8,7 +8,7 @@
 <script src="../wireframe/atlas-config.js"></script><script src="../wireframe/atlas-data.js"></script>
 <!-- Lucide icons (ISC) -->
 <script src="https://cdn.jsdelivr.net/npm/lucide@1.87.0/dist/umd/lucide.min.js"></script>
-<script src="admin.js?v=250"></script><script src="feedback.js"></script>
+<script src="admin.js?v=250"></script><script src="../wireframe/feedback-questions.js?v=260"></script><script src="feedback.js?v=260"></script>
 <style>
 .fb{display:grid;gap:12px;max-width:820px;margin-top:16px}
 .fb article{border:1px solid var(--line,#d9dee5);border-radius:10px;background:var(--paper,#fff);padding:14px 16px}
@@ -17,6 +17,9 @@
 .fb .m b{color:var(--ink,#111)}
 .fb .t{white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0 12px}
 .fb dl{margin:8px 0 12px;display:grid;grid-template-columns:max-content 1fr;gap:4px 14px}.fb dt{font-weight:600}.fb dd{margin:0;overflow-wrap:anywhere}
+.fb-sum{max-width:820px;border:1px solid var(--line,#d9dee5);border-radius:10px;padding:14px 16px;margin-top:16px}.fb-sum h2{font-size:17px;margin:0 0 8px}
+.fb-sum table{width:100%;border-collapse:collapse}.fb-sum td,.fb-sum th{padding:6px 8px 6px 0;text-align:left;border-top:1px solid var(--line,#e3e7ec);font-variant-numeric:tabular-nums}.fb-sum th{font-size:13px;font-weight:600;border-top:0}
+.fb-sum .b{width:38%}.fb-sum .b i{display:block;height:10px;border-radius:5px;background:#1f5fbf}
 </style>
 </head>
 <body>
@@ -29,6 +32,7 @@
   <div class="titlerow"><div><h1>Student feedback</h1><p class="lede">What students sent from the Give feedback link. It is anonymous. Mark each one done once it is handled.</p></div>
     <div class="acts"><button class="btn hidden" id="fbAll" type="button"></button></div></div>
   <div class="msg" id="msg"></div>
+  <div id="fbSum"></div>
   <div class="fb" id="fbList"></div>
 </main>
 </div>

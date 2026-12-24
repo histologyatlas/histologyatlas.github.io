@@ -114,3 +114,23 @@ html.ui .check button.c:disabled:not(.right):not(.wrong):hover{background:var(--
 .fq-row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 0}
 @media (max-width: 860px){ .fq{grid-template-columns:minmax(0,1fr)} }
 .hs-named .hs.hs-dup .hs-name{display:none}.hs-named .hs.hs-dup{border-color:transparent}
+/* a picture taken one part at a time, and parts with a traced outline (Dr. Maykovich, Dec 24, 2026) */
+.hs-steps{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}
+.hs-steps button{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:4px 13px 4px 7px;border:1px solid #c8d2de;border-radius:18px;background:#fff;font:inherit;font-size:14.5px;cursor:pointer}
+.hs-steps button[data-s="-1"]{padding-left:13px}
+.hs-steps button i{font:600 13px/22px system-ui,sans-serif;width:22px;height:22px;border-radius:50%;background:#e6edf7;color:#1f5fbf;text-align:center}
+.hs-steps button:hover{border-color:#1f5fbf}.hs-steps button[aria-pressed=true]{background:#1f5fbf;border-color:#1f5fbf;color:#fff}
+.hs-stepped .hs-say{flex:1;font-size:16px;color:#1d2a3a;min-height:2.8em;display:flex;align-items:center}
+.hs-stepped .hs-tools .btn{flex:none;white-space:nowrap}
+.hs-in{position:relative}
+.hs-stepped .hs-wrap{display:block;overflow:hidden;border:1px solid #c8d2de;border-radius:8px;background:#fcfbf7}
+.hs-stepped .hs-in{position:absolute;transition:left .6s,top .6s,width .6s,height .6s}
+.hs-stepped .hs-wrap img{width:100%;height:100%;max-height:none;max-width:none;border:0;border-radius:0}
+.hs-spot{position:absolute;pointer-events:none;border-radius:8px;box-shadow:0 0 0 6000px rgba(252,251,247,.93)}
+.hs[hidden],.hs-spot[hidden],.hs-next[hidden]{display:none}
+.hs-polys{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hs-polys polygon{fill:transparent;stroke:none;pointer-events:all;cursor:pointer;vector-effect:non-scaling-stroke}
+.hs-polys polygon.on,.hs-named .hs-polys polygon{stroke:#0fb2d0;stroke-width:3px}
+.hs.hs-line{pointer-events:none}.hs.hs-line,.hs.hs-line.on,.hs-named .hs.hs-line{border-color:transparent;box-shadow:none}
+@media (max-width:700px){.hs-stepped .hs-tools{flex-wrap:wrap}.hs-stepped .hs-say{flex-basis:100%}}
+@media (prefers-reduced-motion:reduce){.hs-stepped .hs-in{transition:none}}

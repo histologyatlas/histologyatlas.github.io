@@ -1,0 +1,607 @@
+{
+ "hint": "Hover over any cell to see what it is.",
+ "steps": [
+  {
+   "title": "Start here",
+   "text": "One stem cell feeds every line. Hover over a cell to see its name and what to look for.",
+   "view": [
+    0.0111,
+    0.0057,
+    0.9778,
+    0.1609
+   ]
+  },
+  {
+   "title": "Red blood cells",
+   "text": "Follow the red blood cell line from left to right. Hover over each stage, then find the same cell in the photo under it.",
+   "view": [
+    0.0111,
+    0.1735,
+    0.9778,
+    0.1867
+   ]
+  },
+  {
+   "title": "Granulocytes",
+   "text": "The nucleus bends as the cell gets older. Hover over each stage and say what changed.",
+   "view": [
+    0.0111,
+    0.3671,
+    0.9778,
+    0.3117
+   ]
+  },
+  {
+   "title": "Monocytes and lymphocytes",
+   "text": "Two lines whose nucleus never splits into lobes. Hover over each cell.",
+   "view": [
+    0.0111,
+    0.6857,
+    0.9778,
+    0.1666
+   ]
+  },
+  {
+   "title": "Platelets",
+   "text": "Last line. Hover over the giant and at what it sheds.",
+   "view": [
+    0.0111,
+    0.8592,
+    0.9778,
+    0.135
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "box": [
+    0.1,
+    0.0804,
+    0.0556,
+    0.0287
+   ],
+   "label": "Hematopoietic stem cell",
+   "text": "Rare, and looks like a small lymphocyte, so you cannot name it by eye on a smear. It renews itself and feeds every line."
+  },
+  {
+   "box": [
+    0.2722,
+    0.0488,
+    0.0556,
+    0.0287
+   ],
+   "label": "Myeloid progenitor",
+   "text": "Gives rise to red blood cells, platelets, granulocytes and monocytes."
+  },
+  {
+   "box": [
+    0.2722,
+    0.1178,
+    0.0556,
+    0.0287
+   ],
+   "label": "Lymphoid progenitor",
+   "text": "Gives rise to B cells, T cells and NK cells."
+  },
+  {
+   "box": [
+    0.4056,
+    0.0431,
+    0.0778,
+    0.0402
+   ],
+   "label": "Red blood cell",
+   "text": "The end of the red cell line: see the next panel."
+  },
+  {
+   "box": [
+    0.5083,
+    0.0431,
+    0.0778,
+    0.0402
+   ],
+   "label": "Platelets",
+   "text": "Pieces of megakaryocyte cytoplasm."
+  },
+  {
+   "box": [
+    0.6167,
+    0.0431,
+    0.0778,
+    0.0402
+   ],
+   "label": "Neutrophil",
+   "text": "The end of the main granulocyte line."
+  },
+  {
+   "box": [
+    0.7472,
+    0.0431,
+    0.0778,
+    0.0402
+   ],
+   "label": "Eosinophil",
+   "text": "Same ladder as the neutrophil, with big orange granules."
+  },
+  {
+   "box": [
+    0.8833,
+    0.0431,
+    0.0778,
+    0.0402
+   ],
+   "label": "Monocyte",
+   "text": "Shares an early precursor with the granulocytes."
+  },
+  {
+   "box": [
+    0.4167,
+    0.1178,
+    0.0556,
+    0.0287
+   ],
+   "label": "Lymphocyte",
+   "text": "B cells finish maturing in the marrow. T cells leave early and mature in the thymus."
+  },
+  {
+   "box": [
+    0.0511,
+    0.2043,
+    0.0867,
+    0.0448
+   ],
+   "label": "Proerythroblast",
+   "text": "The first red cell stage you can name. Fine chromatin with nucleoli and the deepest blue cytoplasm in the marrow, from ribosomes getting ready to make hemoglobin."
+  },
+  {
+   "box": [
+    0.0528,
+    0.2927,
+    0.0833,
+    0.0431
+   ],
+   "label": "Proerythroblast",
+   "text": "The real cell on our smear. The first red cell stage you can name. Fine chromatin with nucleoli and the deepest blue cytoplasm in the marrow, from ribosomes getting ready to make hemoglobin."
+  },
+  {
+   "box": [
+    0.2194,
+    0.208,
+    0.0722,
+    0.0373
+   ],
+   "label": "Basophilic erythroblast",
+   "text": "Smaller, with no nucleolus. Still very blue because it is packed with ribosomes."
+  },
+  {
+   "box": [
+    0.2139,
+    0.2927,
+    0.0833,
+    0.0431
+   ],
+   "label": "Basophilic erythroblast",
+   "text": "The real cell on our smear. Smaller, with no nucleolus. Still very blue because it is packed with ribosomes."
+  },
+  {
+   "box": [
+    0.3878,
+    0.2117,
+    0.0578,
+    0.0299
+   ],
+   "label": "Polychromatophilic erythroblast",
+   "text": "Pink hemoglobin mixes with the blue of the ribosomes. The last red cell stage that divides."
+  },
+  {
+   "box": [
+    0.375,
+    0.2927,
+    0.0833,
+    0.0431
+   ],
+   "label": "Polychromatophilic erythroblast",
+   "text": "The real cell on our smear. Pink hemoglobin mixes with the blue of the ribosomes. The last red cell stage that divides."
+  },
+  {
+   "box": [
+    0.555,
+    0.2149,
+    0.0456,
+    0.0236
+   ],
+   "label": "Orthochromatic erythroblast",
+   "text": "Full of hemoglobin. The nucleus is a small solid dot, about to be pushed out and eaten by a macrophage."
+  },
+  {
+   "box": [
+    0.5361,
+    0.2927,
+    0.0833,
+    0.0431
+   ],
+   "label": "Orthochromatic erythroblast",
+   "text": "The real cell on our smear. Full of hemoglobin. The nucleus is a small solid dot, about to be pushed out and eaten by a macrophage."
+  },
+  {
+   "box": [
+    0.7183,
+    0.216,
+    0.0411,
+    0.0213
+   ],
+   "label": "Reticulocyte",
+   "text": "Leftover ribosomes give it a faint blue-gray tint. It finishes maturing in the blood in about a day."
+  },
+  {
+   "box": [
+    0.6972,
+    0.2927,
+    0.0833,
+    0.0431
+   ],
+   "label": "Reticulocyte",
+   "text": "The real cell on our smear. Leftover ribosomes give it a faint blue-gray tint. It finishes maturing in the blood in about a day."
+  },
+  {
+   "box": [
+    0.8817,
+    0.2172,
+    0.0367,
+    0.019
+   ],
+   "label": "Red blood cell",
+   "text": "The finished cell: a sac of hemoglobin with no nucleus. It lives about 120 days."
+  },
+  {
+   "box": [
+    0.8583,
+    0.2927,
+    0.0833,
+    0.0431
+   ],
+   "label": "Red blood cell",
+   "text": "The real cell on our smear. The finished cell: a sac of hemoglobin with no nucleus. It lives about 120 days."
+  },
+  {
+   "box": [
+    0.6483,
+    0.2353,
+    0.02,
+    0.0103
+   ],
+   "label": "Extruded nucleus",
+   "text": "Pushed out of the orthochromatic erythroblast and eaten by a macrophage."
+  },
+  {
+   "box": [
+    0.0556,
+    0.4016,
+    0.0778,
+    0.0402
+   ],
+   "label": "Myeloblast",
+   "text": "The youngest granulocyte you can name: a big nucleus with fine chromatin and nucleoli, and a thin blue rim."
+  },
+  {
+   "box": [
+    0.0528,
+    0.4797,
+    0.0833,
+    0.0431
+   ],
+   "label": "Myeloblast",
+   "text": "The real cell on our smear. The youngest granulocyte you can name: a big nucleus with fine chromatin and nucleoli, and a thin blue rim."
+  },
+  {
+   "box": [
+    0.2072,
+    0.3967,
+    0.0967,
+    0.05
+   ],
+   "label": "Promyelocyte",
+   "text": "Primary (azurophilic) granules appear, and some lie over the nucleus. All three granulocytes still look the same here."
+  },
+  {
+   "box": [
+    0.2139,
+    0.4797,
+    0.0833,
+    0.0431
+   ],
+   "label": "Promyelocyte",
+   "text": "The real cell on our smear. Primary (azurophilic) granules appear, and some lie over the nucleus. All three granulocytes still look the same here."
+  },
+  {
+   "box": [
+    0.3783,
+    0.4019,
+    0.0767,
+    0.0396
+   ],
+   "label": "Myelocyte",
+   "text": "Specific (secondary) granules appear, so from here you can tell the three granulocytes apart. The last stage that divides."
+  },
+  {
+   "box": [
+    0.375,
+    0.4797,
+    0.0833,
+    0.0431
+   ],
+   "label": "Myelocyte",
+   "text": "The real cell on our smear. Specific (secondary) granules appear, so from here you can tell the three granulocytes apart. The last stage that divides."
+  },
+  {
+   "box": [
+    0.5444,
+    0.4045,
+    0.0667,
+    0.0345
+   ],
+   "label": "Metamyelocyte",
+   "text": "The nucleus is dented less than halfway. It no longer divides."
+  },
+  {
+   "box": [
+    0.5361,
+    0.4797,
+    0.0833,
+    0.0431
+   ],
+   "label": "Metamyelocyte",
+   "text": "The real cell on our smear. The nucleus is dented less than halfway. It no longer divides."
+  },
+  {
+   "box": [
+    0.7078,
+    0.4056,
+    0.0622,
+    0.0322
+   ],
+   "label": "Band",
+   "text": "The nucleus is one curved band, with no thin strands yet."
+  },
+  {
+   "box": [
+    0.6972,
+    0.4797,
+    0.0833,
+    0.0431
+   ],
+   "label": "Band",
+   "text": "The real cell on our smear. The nucleus is one curved band, with no thin strands yet."
+  },
+  {
+   "box": [
+    0.8689,
+    0.4056,
+    0.0622,
+    0.0322
+   ],
+   "label": "Segmented neutrophil",
+   "text": "The finished neutrophil, ready to leave for the blood."
+  },
+  {
+   "box": [
+    0.8583,
+    0.4797,
+    0.0833,
+    0.0431
+   ],
+   "label": "Segmented neutrophil",
+   "text": "The real cell on our smear. The finished neutrophil, ready to leave for the blood."
+  },
+  {
+   "box": [
+    0.2728,
+    0.5435,
+    0.0767,
+    0.0396
+   ],
+   "label": "Eosinophilic myelocyte",
+   "text": "An eosinophil in the making: big orange granules around a round nucleus."
+  },
+  {
+   "box": [
+    0.2694,
+    0.6294,
+    0.0833,
+    0.0431
+   ],
+   "label": "Eosinophilic myelocyte",
+   "text": "The real cell on our smear. An eosinophil in the making: big orange granules around a round nucleus."
+  },
+  {
+   "box": [
+    0.4444,
+    0.5461,
+    0.0667,
+    0.0345
+   ],
+   "label": "Eosinophil",
+   "text": "Big, even orange granules and usually two lobes."
+  },
+  {
+   "box": [
+    0.4361,
+    0.6294,
+    0.0833,
+    0.0431
+   ],
+   "label": "Eosinophil",
+   "text": "The real cell on our smear. Big, even orange granules and usually two lobes."
+  },
+  {
+   "box": [
+    0.6694,
+    0.5447,
+    0.0722,
+    0.0373
+   ],
+   "label": "Basophilic myelocyte",
+   "text": "Rare. Large dark granules over a round nucleus. Our smear does not have a labeled one."
+  },
+  {
+   "box": [
+    0.8422,
+    0.5478,
+    0.06,
+    0.031
+   ],
+   "label": "Basophil",
+   "text": "Large dark blue-purple granules hide the nucleus. The rarest granulocyte in blood."
+  },
+  {
+   "box": [
+    0.8306,
+    0.6294,
+    0.0833,
+    0.0431
+   ],
+   "label": "Basophil",
+   "text": "The real cell on our smear. Large dark blue-purple granules hide the nucleus. The rarest granulocyte in blood."
+  },
+  {
+   "box": [
+    0.0422,
+    0.7219,
+    0.0822,
+    0.0425
+   ],
+   "label": "Monoblast",
+   "text": "Looks much like a myeloblast. Rare in normal marrow."
+  },
+  {
+   "box": [
+    0.1867,
+    0.7219,
+    0.0822,
+    0.0425
+   ],
+   "label": "Promonocyte",
+   "text": "A folded nucleus with chromatin that is still fine."
+  },
+  {
+   "box": [
+    0.3311,
+    0.7219,
+    0.0822,
+    0.0425
+   ],
+   "label": "Monocyte",
+   "text": "The biggest cell in normal blood. It circulates for one to three days."
+  },
+  {
+   "box": [
+    0.3306,
+    0.8012,
+    0.0833,
+    0.0431
+   ],
+   "label": "Monocyte",
+   "text": "The real cell on our smear. The biggest cell in normal blood. It circulates for one to three days."
+  },
+  {
+   "box": [
+    0.4667,
+    0.7173,
+    0.1,
+    0.0517
+   ],
+   "label": "Macrophage",
+   "text": "A monocyte that has settled in tissue, with foamy cytoplasm full of vacuoles."
+  },
+  {
+   "box": [
+    0.6439,
+    0.7271,
+    0.0622,
+    0.0322
+   ],
+   "label": "Lymphoblast",
+   "text": "The precursor of B and T cells. By eye it can look just like a myeloblast."
+  },
+  {
+   "box": [
+    0.7794,
+    0.7325,
+    0.0411,
+    0.0213
+   ],
+   "label": "Small lymphocyte",
+   "text": "About as wide as one red blood cell. B and T cells look the same on a smear."
+  },
+  {
+   "box": [
+    0.7583,
+    0.8012,
+    0.0833,
+    0.0431
+   ],
+   "label": "Small lymphocyte",
+   "text": "The real cell on our smear. About as wide as one red blood cell. B and T cells look the same on a smear."
+  },
+  {
+   "box": [
+    0.8894,
+    0.7219,
+    0.0822,
+    0.0425
+   ],
+   "label": "Plasma cell",
+   "text": "A B cell that now makes antibody. The nucleus sits to one side with chromatin like a clock face, in deep blue cytoplasm with a pale spot beside the nucleus, which is the Golgi."
+  },
+  {
+   "box": [
+    0.8889,
+    0.8012,
+    0.0833,
+    0.0431
+   ],
+   "label": "Plasma cell",
+   "text": "The real cell on our smear. A B cell that now makes antibody. The nucleus sits to one side with chromatin like a clock face, in deep blue cytoplasm with a pale spot beside the nucleus, which is the Golgi."
+  },
+  {
+   "box": [
+    0.1189,
+    0.9121,
+    0.0956,
+    0.0494
+   ],
+   "label": "Megakaryoblast",
+   "text": "The first stage of the platelet line, rare on a smear."
+  },
+  {
+   "box": [
+    0.3511,
+    0.9,
+    0.1422,
+    0.0735
+   ],
+   "label": "Megakaryocyte",
+   "text": "The giant of the marrow, 50 to 100 micrometers across. It sits against a sinusoid and reaches arms of cytoplasm into the blood."
+  },
+  {
+   "box": [
+    0.675,
+    0.9181,
+    0.0833,
+    0.0402
+   ],
+   "label": "Platelets",
+   "text": "2 to 3 micrometer pieces of megakaryocyte cytoplasm. No nucleus. They plug damaged vessels."
+  },
+  {
+   "box": [
+    0.8333,
+    0.9081,
+    0.1111,
+    0.0575
+   ],
+   "label": "Platelets",
+   "text": "Real platelets on our blood smear, beside red blood cells."
+  }
+ ]
+}
