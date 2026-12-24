@@ -18,7 +18,7 @@
     0.1289
    ],
    "label": "Neutrophil",
-   "text": "The most common white cell. Three to five lobes joined by thin strands, faint lilac granules. About two red cells wide."
+   "text": "The most common white cell. Three to five lobes joined by thin strands, faint lilac granules. About two red blood cells wide."
   },
   {
    "box": [
@@ -28,7 +28,7 @@
     0.0895
    ],
    "label": "Small lymphocyte",
-   "text": "About the size of a red cell. A round, dark nucleus fills almost all of it, with a thin rim of sky-blue cytoplasm."
+   "text": "About the size of a red blood cell. A round, dark nucleus fills almost all of it, with a thin rim of sky-blue cytoplasm."
   },
   {
    "box": [
@@ -38,7 +38,7 @@
     0.1684
    ],
    "label": "Monocyte",
-   "text": "The biggest white cell, two to three red cells wide. A folded, kidney-shaped nucleus with lacy chromatin and gray-blue cytoplasm."
+   "text": "The biggest white cell, two to three red blood cells wide. A folded, kidney-shaped nucleus with lacy chromatin and gray-blue cytoplasm."
   },
   {
    "box": [
@@ -88,7 +88,7 @@
     0.051
    ],
    "label": "Platelet",
-   "text": "A fragment of a megakaryocyte, not a whole cell. Small, purple and granular, about a third of a red cell. Platelets plug leaks."
+   "text": "A fragment of a megakaryocyte, not a whole cell. Small, purple and granular, about a third of a red blood cell. Platelets plug leaks."
   },
   {
    "box": [
@@ -98,7 +98,7 @@
     0.051
    ],
    "label": "Platelet",
-   "text": "A fragment of a megakaryocyte, not a whole cell. Small, purple and granular, about a third of a red cell. Platelets plug leaks."
+   "text": "A fragment of a megakaryocyte, not a whole cell. Small, purple and granular, about a third of a red blood cell. Platelets plug leaks."
   },
   {
    "box": [
@@ -108,7 +108,7 @@
     0.051
    ],
    "label": "Platelet",
-   "text": "A fragment of a megakaryocyte, not a whole cell. Small, purple and granular, about a third of a red cell. Platelets plug leaks."
+   "text": "A fragment of a megakaryocyte, not a whole cell. Small, purple and granular, about a third of a red blood cell. Platelets plug leaks."
   },
   {
    "box": [

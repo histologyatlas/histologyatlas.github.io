@@ -8,7 +8,7 @@
 0.19
 ],
 "label": "Bone marrow",
-"text": "Inside spongy bone. Makes red cells, platelets and all white cells, and is where B cells mature. A primary lymphoid organ."
+"text": "Inside spongy bone. Makes red blood cells, platelets and all white cells, and is where B cells mature. A primary lymphoid organ."
 },
 {
 "box": [
@@ -48,7 +48,7 @@
 0.19
 ],
 "label": "Spleen",
-"text": "Blood flows through it. Red pulp removes old red cells; white pulp lets lymphocytes check the blood for invaders. A secondary lymphoid organ."
+"text": "Blood flows through it. Red pulp removes old red blood cells; white pulp lets lymphocytes check the blood for invaders. A secondary lymphoid organ."
 },
 {
 "box": [
@@ -498,7 +498,7 @@
 0.13
 ],
 "label": "Red pulp",
-"text": "Most of the spleen: blood-filled cords and sinusoids where macrophages remove old red cells."
+"text": "Most of the spleen: blood-filled cords and sinusoids where macrophages remove old red blood cells."
 },
 {
 "box": [
