@@ -19,7 +19,7 @@
     "microns_per_pixel": 0.1386,
     "objective": "100x oil scan; micron size to confirm from the Aperio record"
   },
-  "summary": "A marrow aspirate shows the blood cells while they are still being made. Read each line as a sequence: cells get smaller, the nucleus condenses and loses its nucleolus, and the cytoplasm changes from blue (ribosomes) to its final color. In the granulocyte line the nucleus goes from round to kidney to band to lobed; in the red cell line the cytoplasm goes from deep blue to lilac to pink while the nucleus shrinks and is pushed out. Megakaryocytes are the giants with one big lobulated nucleus.",
+  "summary": "A marrow aspirate shows the blood cells while they are still being made. Read each line as a sequence: cells get smaller, the nucleus condenses and loses its nucleolus, and the cytoplasm changes from blue (ribosomes) to its final color. In the granulocyte line the nucleus goes from round to kidney to band to lobed; in the red blood cell line the cytoplasm goes from deep blue to lilac to pink while the nucleus shrinks and is pushed out. Megakaryocytes are the giants with one big lobulated nucleus.",
   "regions": [
     {
       "id": "myeloblast",
@@ -3167,7 +3167,7 @@
           ]
         ]
       ],
-      "part_of": "Red cell line in the marrow; the earliest named erythroid cell.",
+      "part_of": "Red blood cell line in the marrow; the earliest named erythroid cell.",
       "identify": "Large cell with a big round nucleus, fine chromatin and nucleoli, and a rim of very deep blue cytoplasm (deeper than a myeloblast), sometimes with small bumps on the surface.",
       "function": "Starts making hemoglobin. The deep blue comes from the ribosomes that will build it. Erythropoietin from the kidney drives this line.",
       "examples": [
@@ -3378,7 +3378,7 @@
       ],
       "confidence": "Claude, low",
       "source_note": "Aperio 2 marrow smear, cell 194; Aperio 2 marrow smear, cell 54",
-      "description": "The proerythroblast (also called pronormoblast or rubriblast) is the earliest erythroid cell that can be recognized by its looks. It comes from the megakaryocyte-erythroid progenitor through the burst-forming and colony-forming units of the erythroid line. It is a large cell, 14 to 20 micrometers, with a big round nucleus, fine chromatin and one or two nucleoli. The thin rim of cytoplasm is a very deep, intense blue, darker than that of a myeloblast, because it is crowded with free ribosomes. Small cytoplasmic blebs or a pale perinuclear halo may be seen.\n\nProerythroblasts express receptors for erythropoietin and for transferrin and start taking in iron. Erythropoietin, made by peritubular cells in the kidney in response to low oxygen, rescues these early erythroid cells from apoptosis and drives their expansion. A proerythroblast goes through about four divisions on the way to mature red cells, so each one yields roughly 16 red cells. Giant proerythroblasts with inclusions are a clue to parvovirus B19 infection, which targets this line and can cause transient red cell aplasia.",
+      "description": "The proerythroblast (also called pronormoblast or rubriblast) is the earliest erythroid cell that can be recognized by its looks. It comes from the megakaryocyte-erythroid progenitor through the burst-forming and colony-forming units of the erythroid line. It is a large cell, 14 to 20 micrometers, with a big round nucleus, fine chromatin and one or two nucleoli. The thin rim of cytoplasm is a very deep, intense blue, darker than that of a myeloblast, because it is crowded with free ribosomes. Small cytoplasmic blebs or a pale perinuclear halo may be seen.\n\nProerythroblasts express receptors for erythropoietin and for transferrin and start taking in iron. Erythropoietin, made by peritubular cells in the kidney in response to low oxygen, rescues these early erythroid cells from apoptosis and drives their expansion. A proerythroblast goes through about four divisions on the way to mature red blood cells, so each one yields roughly 16 red blood cells. Giant proerythroblasts with inclusions are a clue to parvovirus B19 infection, which targets this line and can cause transient red cell aplasia.",
       "group": "Erythroid series"
     },
     {
@@ -3586,7 +3586,7 @@
           ]
         ]
       ],
-      "part_of": "Red cell line, after the proerythroblast.",
+      "part_of": "Red blood cell line, after the proerythroblast.",
       "identify": "Smaller than the proerythroblast, round nucleus with chromatin starting to clump (a checkerboard look), no nucleolus, and strongly blue cytoplasm.",
       "function": "Still dividing and filling up with ribosomes; hemoglobin is being made but not yet enough to color the cytoplasm.",
       "examples": [],
@@ -3800,7 +3800,7 @@
           ]
         ]
       ],
-      "part_of": "Red cell line, the middle stage.",
+      "part_of": "Red blood cell line, the middle stage.",
       "identify": "Smaller cell with a round nucleus of coarse, clumped chromatin and gray-blue to lilac cytoplasm, because pink hemoglobin is now mixed with blue ribosomes.",
       "function": "The last stage that divides. Hemoglobin builds up as the ribosomes fall.",
       "examples": [
@@ -4011,7 +4011,7 @@
       ],
       "confidence": "Claude, medium",
       "source_note": "Aperio 2 marrow smear, cell 43; Aperio 2 marrow smear, cell 180",
-      "description": "The polychromatophilic erythroblast is the middle stage of red cell development. It is smaller than a basophilic erythroblast, about 10 to 12 micrometers, with a round nucleus of coarse, darkly clumped chromatin. Its name means many colors loving: its cytoplasm is a mix of gray-blue and lilac, because blue ribosomes are now mixed with enough pink hemoglobin to change the tint. The proportion shifts from blue toward pink as the cell matures.\n\nThis is the last erythroid stage that can divide. After the final division, the cell continues to accumulate hemoglobin while its ribosomes decline and its nucleus condenses further. These cells are abundant in erythroblastic islands and are among the most numerous erythroid cells on a normal marrow aspirate. In iron deficiency they look small with ragged, scanty cytoplasm because hemoglobin production cannot keep up. With an iron stain (Prussian blue), erythroblasts can show iron granules; ringed sideroblasts, with iron-loaded mitochondria encircling the nucleus, point to sideroblastic anemia.",
+      "description": "The polychromatophilic erythroblast is the middle stage of red blood cell development. It is smaller than a basophilic erythroblast, about 10 to 12 micrometers, with a round nucleus of coarse, darkly clumped chromatin. Its name means many colors loving: its cytoplasm is a mix of gray-blue and lilac, because blue ribosomes are now mixed with enough pink hemoglobin to change the tint. The proportion shifts from blue toward pink as the cell matures.\n\nThis is the last erythroid stage that can divide. After the final division, the cell continues to accumulate hemoglobin while its ribosomes decline and its nucleus condenses further. These cells are abundant in erythroblastic islands and are among the most numerous erythroid cells on a normal marrow aspirate. In iron deficiency they look small with ragged, scanty cytoplasm because hemoglobin production cannot keep up. With an iron stain (Prussian blue), erythroblasts can show iron granules; ringed sideroblasts, with iron-loaded mitochondria encircling the nucleus, point to sideroblastic anemia.",
       "group": "Erythroid series"
     },
     {
@@ -4219,8 +4219,8 @@
           ]
         ]
       ],
-      "part_of": "Red cell line, the last nucleated stage.",
-      "identify": "Small cell, about the size of a red cell, with a small, very dark, dense (pyknotic) nucleus and cytoplasm almost as pink as a mature red cell.",
+      "part_of": "Red blood cell line, the last nucleated stage.",
+      "identify": "Small cell, about the size of a red blood cell, with a small, very dark, dense (pyknotic) nucleus and cytoplasm almost as pink as a mature red blood cell.",
       "function": "No longer divides. It pushes out its nucleus to become a reticulocyte; macrophages eat the extruded nuclei.",
       "examples": [
         {
@@ -4634,7 +4634,7 @@
       ],
       "confidence": "Claude, high",
       "source_note": "Aperio 2 marrow smear, cell 36; Aperio 2 marrow smear, cell 161; Aperio 2 marrow smear, cell 83",
-      "description": "The orthochromatic erythroblast (also called normoblast) is the last nucleated stage of the red cell line. It is about the size of a mature red cell, 8 to 10 micrometers, with a small, very dense, dark nucleus (pyknotic) that may sit off-center. Its cytoplasm is pink, nearly the same color as a mature red cell (orthochromatic means correct color), because hemoglobin now fills it, with only a faint gray tone from the last ribosomes.\n\nThis cell no longer divides. Its final step is to expel its nucleus: the condensed nucleus moves to one side, wrapped in a thin rim of cytoplasm and membrane, and is pinched off. The nucleus is then engulfed by the central macrophage of the erythroblastic island, and the remaining cell becomes a reticulocyte. Nucleated red cells are normally absent from adult blood; their appearance on a blood smear signals severe stress on the marrow, such as massive hemolysis, or marrow infiltration by tumor or fibrosis.",
+      "description": "The orthochromatic erythroblast (also called normoblast) is the last nucleated stage of the red blood cell line. It is about the size of a mature red blood cell, 8 to 10 micrometers, with a small, very dense, dark nucleus (pyknotic) that may sit off-center. Its cytoplasm is pink, nearly the same color as a mature red blood cell (orthochromatic means correct color), because hemoglobin now fills it, with only a faint gray tone from the last ribosomes.\n\nThis cell no longer divides. Its final step is to expel its nucleus: the condensed nucleus moves to one side, wrapped in a thin rim of cytoplasm and membrane, and is pinched off. The nucleus is then engulfed by the central macrophage of the erythroblastic island, and the remaining cell becomes a reticulocyte. Nucleated red blood cells are normally absent from adult blood; their appearance on a blood smear signals severe stress on the marrow, such as massive hemolysis, or marrow infiltration by tumor or fibrosis.",
       "group": "Erythroid series"
     },
     {
@@ -5058,11 +5058,11 @@
       ],
       "part_of": "Monocyte line; the resident macrophage of the marrow.",
       "identify": "Large cell with abundant pale, foamy or vacuolated cytoplasm that may hold eaten debris, nuclei or iron, and a round to oval nucleus.",
-      "function": "Eats the nuclei pushed out by red cell precursors and old cells, stores iron and passes it to developing red cells; sits at the center of erythroblastic islands.",
+      "function": "Eats the nuclei pushed out by red blood cell precursors and old cells, stores iron and passes it to developing red blood cells; sits at the center of erythroblastic islands.",
       "examples": [],
       "confidence": "Claude, medium",
       "source_note": "Aperio 2 marrow smear, cell 144",
-      "description": "Marrow macrophages are large resident cells, often 20 to 30 micrometers, with abundant pale, foamy or vacuolated cytoplasm and a round to oval nucleus with fine chromatin. Their cytoplasm often holds ingested material: nuclear fragments, whole cells or iron pigment. They derive from monocytes but many are long-lived residents of the marrow stroma.\n\nThey do several jobs. As the central nurse cell of erythroblastic islands, a macrophage holds developing red cell precursors with adhesion molecules, passes them iron, and eats the nuclei that orthochromatic erythroblasts expel. Macrophages also clear apoptotic cells and debris from the active marrow. They store iron as ferritin and hemosiderin, so a Prussian blue stain of the aspirate shows marrow iron stores; absent storage iron in macrophages is the gold standard for iron deficiency, while abundant iron with few iron-containing erythroblasts suggests the anemia of chronic disease. In Gaucher disease, macrophages filled with glucocerebroside develop a crinkled tissue paper look.",
+      "description": "Marrow macrophages are large resident cells, often 20 to 30 micrometers, with abundant pale, foamy or vacuolated cytoplasm and a round to oval nucleus with fine chromatin. Their cytoplasm often holds ingested material: nuclear fragments, whole cells or iron pigment. They derive from monocytes but many are long-lived residents of the marrow stroma.\n\nThey do several jobs. As the central nurse cell of erythroblastic islands, a macrophage holds developing red blood cell precursors with adhesion molecules, passes them iron, and eats the nuclei that orthochromatic erythroblasts expel. Macrophages also clear apoptotic cells and debris from the active marrow. They store iron as ferritin and hemosiderin, so a Prussian blue stain of the aspirate shows marrow iron stores; absent storage iron in macrophages is the gold standard for iron deficiency, while abundant iron with few iron-containing erythroblasts suggests the anemia of chronic disease. In Gaucher disease, macrophages filled with glucocerebroside develop a crinkled tissue paper look.",
       "group": "Other cells"
     },
     {
@@ -6941,7 +6941,7 @@
       "examples": [],
       "confidence": "faculty label",
       "source_note": "Aperio 2, faculty label 'Megakaryocyte showing emperipolesis of neutrophil'",
-      "description": "Emperipolesis means another whole cell, most often a neutrophil but sometimes a red cell or lymphocyte, lying within the cytoplasm of a megakaryocyte. The captured cell looks intact and healthy, not partly digested. It differs from phagocytosis, in which an engulfed cell is destroyed: in emperipolesis the cell enters and can leave again. Electron microscopy shows that the cell actually sits within the demarcation membrane system of the megakaryocyte, which is connected to the outside.\n\nWhy it happens is not fully understood. It may be a route by which cells pass through megakaryocytes on their way to the sinusoids, and recent work suggests that neutrophils inside megakaryocytes may transfer membrane to them and boost platelet production. A small amount of emperipolesis is a normal finding on marrow smears. It is increased in some conditions, notably primary myelofibrosis and other myeloproliferative neoplasms, where it is thought to help release growth factors such as TGF-beta that promote fibrosis.",
+      "description": "Emperipolesis means another whole cell, most often a neutrophil but sometimes a red blood cell or lymphocyte, lying within the cytoplasm of a megakaryocyte. The captured cell looks intact and healthy, not partly digested. It differs from phagocytosis, in which an engulfed cell is destroyed: in emperipolesis the cell enters and can leave again. Electron microscopy shows that the cell actually sits within the demarcation membrane system of the megakaryocyte, which is connected to the outside.\n\nWhy it happens is not fully understood. It may be a route by which cells pass through megakaryocytes on their way to the sinusoids, and recent work suggests that neutrophils inside megakaryocytes may transfer membrane to them and boost platelet production. A small amount of emperipolesis is a normal finding on marrow smears. It is increased in some conditions, notably primary myelofibrosis and other myeloproliferative neoplasms, where it is thought to help release growth factors such as TGF-beta that promote fibrosis.",
       "group": "Megakaryocytes"
     },
     {
@@ -6949,13 +6949,13 @@
       "label": "Erythroblastic island",
       "box": null,
       "outline": null,
-      "part_of": "Red cell line plus its nurse macrophage.",
-      "identify": "A ring of red cell precursors at different stages packed around one central macrophage.",
-      "function": "The unit where red cells mature: the central macrophage passes iron to the precursors and eats their extruded nuclei.",
+      "part_of": "Red blood cell line plus its nurse macrophage.",
+      "identify": "A ring of red blood cell precursors at different stages packed around one central macrophage.",
+      "function": "The unit where red blood cells mature: the central macrophage passes iron to the precursors and eats their extruded nuclei.",
       "examples": [],
       "confidence": "please find one",
       "source_note": "Not placed: faculty asked to find a clear example on the smear.",
-      "description": "The erythroblastic island is the basic unit where red cells mature in the marrow. It consists of one central macrophage surrounded by a ring of erythroid precursors at different stages, from proerythroblasts to orthochromatic erythroblasts, often with the earliest cells closest to the macrophage and the more mature ones further out. On an aspirate it appears as a cluster of round erythroid cells with dark nuclei pressed around a larger, paler cell with abundant cytoplasm.\n\nThe central macrophage is anchored to the precursors by adhesion molecules and supports them in several ways. It passes iron to them, secretes signals that encourage division and survival, and engulfs the nuclei that orthochromatic erythroblasts expel as they become reticulocytes. Islands sit close to marrow sinusoids, so newly formed reticulocytes can cross into the blood quickly. Erythroblastic islands become more numerous when red cell production is increased, as after bleeding or in hemolysis. In the anemia of chronic disease, the macrophage holds on to iron under the influence of hepcidin, starving the surrounding precursors.",
+      "description": "The erythroblastic island is the basic unit where red blood cells mature in the marrow. It consists of one central macrophage surrounded by a ring of erythroid precursors at different stages, from proerythroblasts to orthochromatic erythroblasts, often with the earliest cells closest to the macrophage and the more mature ones further out. On an aspirate it appears as a cluster of round erythroid cells with dark nuclei pressed around a larger, paler cell with abundant cytoplasm.\n\nThe central macrophage is anchored to the precursors by adhesion molecules and supports them in several ways. It passes iron to them, secretes signals that encourage division and survival, and engulfs the nuclei that orthochromatic erythroblasts expel as they become reticulocytes. Islands sit close to marrow sinusoids, so newly formed reticulocytes can cross into the blood quickly. Erythroblastic islands become more numerous when red blood cell production is increased, as after bleeding or in hemolysis. In the anemia of chronic disease, the macrophage holds on to iron under the influence of hepcidin, starving the surrounding precursors.",
       "group": "Erythroid series"
     }
   ],
@@ -6974,7 +6974,7 @@
       "region": "orthochromatic-erythroblast",
       "prompt": "Name this small cell with a tiny dark nucleus and pink cytoplasm.",
       "answer": "Orthochromatic erythroblast",
-      "why": "Pink cytoplasm like a red cell plus a small pyknotic nucleus about to be pushed out is the last nucleated red cell stage."
+      "why": "Pink cytoplasm like a red blood cell plus a small pyknotic nucleus about to be pushed out is the last nucleated red blood cell stage."
     },
     {
       "type": "identify",

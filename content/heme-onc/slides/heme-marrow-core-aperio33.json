@@ -31979,12 +31979,12 @@
       "box": null,
       "outline": null,
       "part_of": "The blood vessels of the marrow.",
-      "identify": "Thin-walled, wide vascular channel lined by flat endothelium, filled with red cells, between the cords of blood-forming cells.",
+      "identify": "Thin-walled, wide vascular channel lined by flat endothelium, filled with red blood cells, between the cords of blood-forming cells.",
       "function": "Lets newly made cells into the blood: mature cells squeeze across the thin wall, and megakaryocytes push platelets through it.",
       "examples": [],
       "confidence": "please find one",
       "source_note": "Not placed: no clearly open sinusoid found in the areas Claude checked.",
-      "description": "Marrow sinusoids are wide, thin-walled blood vessels that form a network through the hematopoietic tissue. They receive blood from small arterioles branching off the nutrient artery, then drain into a central venous sinus and out of the bone. Their wall is a single layer of flat endothelial cells with a thin, discontinuous basement membrane, partly covered on the outside by adventitial reticular cells. In section they look like open channels filled with red cells, running between cords of blood-forming cells.\n\nSinusoids are the exit route for new blood cells. Mature cells squeeze through temporary pores that open through the endothelial cells themselves; immature cells are held back because they are larger and less flexible and stick to the stroma. Megakaryocytes sit against the sinusoid wall and push proplatelets into the lumen. The endothelial and perivascular cells around sinusoids also form part of the stem cell niche, making signals such as CXCL12 and stem cell factor. When the marrow is infiltrated by tumor or fibrosis, this barrier fails and immature cells leak into the blood, giving a leukoerythroblastic picture.",
+      "description": "Marrow sinusoids are wide, thin-walled blood vessels that form a network through the hematopoietic tissue. They receive blood from small arterioles branching off the nutrient artery, then drain into a central venous sinus and out of the bone. Their wall is a single layer of flat endothelial cells with a thin, discontinuous basement membrane, partly covered on the outside by adventitial reticular cells. In section they look like open channels filled with red blood cells, running between cords of blood-forming cells.\n\nSinusoids are the exit route for new blood cells. Mature cells squeeze through temporary pores that open through the endothelial cells themselves; immature cells are held back because they are larger and less flexible and stick to the stroma. Megakaryocytes sit against the sinusoid wall and push proplatelets into the lumen. The endothelial and perivascular cells around sinusoids also form part of the stem cell niche, making signals such as CXCL12 and stem cell factor. When the marrow is infiltrated by tumor or fibrosis, this barrier fails and immature cells leak into the blood, giving a leukoerythroblastic picture.",
       "group": "Marrow"
     },
     {
@@ -32047,12 +32047,12 @@
       ],
       "outline": null,
       "part_of": "Not marrow: blood collected with the core.",
-      "identify": "Bright red area made of red cells with no structure, at the far end of the core.",
+      "identify": "Bright red area made of red blood cells with no structure, at the far end of the core.",
       "function": "Shows blood pulled in with the biopsy. It is not marrow and is left out of the read.",
       "examples": [],
       "confidence": "Claude, low",
       "source_note": "Is this blood or something else?",
-      "description": "This region is not marrow tissue. It is peripheral blood, and possibly some aspirated marrow blood, that was drawn into the needle along with the core and clotted at one end. It appears as a bright red mass of tightly packed red cells with no architecture, often with strands of pink fibrin and scattered white cells caught in it. It contains no bone trabeculae, fat cells or organized hematopoietic tissue.\n\nIt is a collection artifact, not a finding about the patient's marrow. The pathologist leaves it out when judging cellularity, cell lines and architecture, because counting it would underestimate how cellular the marrow is and would mix in circulating cells. Separately from the core, the laboratory may make a clot section on purpose from aspirated marrow blood, which can contain marrow particles and is useful, but a blood clot at the end of a core like this one is simply blood. Learning to separate real marrow from blood, fibrous tissue and crush artifact is an important part of reading any biopsy.",
+      "description": "This region is not marrow tissue. It is peripheral blood, and possibly some aspirated marrow blood, that was drawn into the needle along with the core and clotted at one end. It appears as a bright red mass of tightly packed red blood cells with no architecture, often with strands of pink fibrin and scattered white cells caught in it. It contains no bone trabeculae, fat cells or organized hematopoietic tissue.\n\nIt is a collection artifact, not a finding about the patient's marrow. The pathologist leaves it out when judging cellularity, cell lines and architecture, because counting it would underestimate how cellular the marrow is and would mix in circulating cells. Separately from the core, the laboratory may make a clot section on purpose from aspirated marrow blood, which can contain marrow particles and is useful, but a blood clot at the end of a core like this one is simply blood. Learning to separate real marrow from blood, fibrous tissue and crush artifact is an important part of reading any biopsy.",
       "group": "Blood"
     }
   ],

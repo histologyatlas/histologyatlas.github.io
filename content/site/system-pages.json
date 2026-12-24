@@ -6,11 +6,11 @@
         "parts": ["adipocyte", "megakaryocyte", "sinusoid", "osteoblast"] },
       { "slide": "heme-marrow-smear-aperio2", "line": "The same tissue smeared thin. Here are the stages of a neutrophil, youngest first.",
         "cells": ["myeloblast#2", "promyelocyte#1", "neutrophilic-myelocyte#9", "neutrophilic-metamyelocyte#1", "band-neutrophil#5", "segmented-neutrophil#1"] },
-      { "slide": "heme-blood-smear-aperio", "line": "Mature cells traveling in the blood. Use the red cell as your ruler.",
+      { "slide": "heme-blood-smear-aperio", "line": "Mature cells traveling in the blood. Use the red blood cell as your ruler.",
         "cells": ["red-blood-cell#4", "platelet#3", "neutrophil#8", "eosinophil#3", "basophil#1", "lymphocyte#1", "monocyte#1"] },
       { "slide": "heme-lymph-node-aperio39", "line": "Lymphocytes gather here and respond to what the lymph brings in.",
         "parts": ["primary-lymphoid-nodule", "secondary-lymphoid-nodule", "medullary-sinuses", "tingible-body-macrophage"] },
-      { "slide": "heme-spleen-aperio169", "line": "Blood is filtered here, and worn-out red cells are removed.",
+      { "slide": "heme-spleen-aperio169", "line": "Blood is filtered here, and worn-out red blood cells are removed.",
         "parts": ["trabeculae", "secondary-lymphoid-nodule", "periarteriolar-lymphoid-sheath", "central-artery-cross"] }
     ]
   }

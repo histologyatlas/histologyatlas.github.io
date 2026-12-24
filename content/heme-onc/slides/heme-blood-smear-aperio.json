@@ -17,11 +17,11 @@
     "microns_per_pixel": 0.1386,
     "objective": "100x oil scan; micron size from the Aperio record"
   },
-  "summary": "A blood smear is one layer of blood spread on glass and stained so each cell shows its own color. Start in the thin feathered area where red cells barely touch. Use the red cell (7 to 8 micrometers) as your ruler, then sort each white cell by nucleus shape and granules: lobed nucleus with fine pink granules is a neutrophil, orange granules an eosinophil, dark purple granules a basophil, round dark nucleus with a rim of blue a lymphocyte, and the big cell with a folded nucleus a monocyte.",
+  "summary": "A blood smear is one layer of blood spread on glass and stained so each cell shows its own color. Start in the thin feathered area where red blood cells barely touch. Use the red blood cell (7 to 8 micrometers) as your ruler, then sort each white cell by nucleus shape and granules: lobed nucleus with fine pink granules is a neutrophil, orange granules an eosinophil, dark purple granules a basophil, round dark nucleus with a rim of blue a lymphocyte, and the big cell with a folded nucleus a monocyte.",
   "regions": [
     {
       "id": "red-blood-cell",
-      "group": "Red cells",
+      "group": "Red blood cells",
       "label": "Red blood cell",
       "box": [0.87832, 0.10764, 0.00695, 0.00695],
       "outline": [
@@ -226,7 +226,7 @@
       "examples": [],
       "confidence": "faculty label",
       "source_note": "Aperio 5 faculty label at (42076, 15983)",
-      "description": "The red blood cell, or erythrocyte, is the most common cell on any blood smear, about 5 million per microliter. A mature red cell has no nucleus, no mitochondria and no ribosomes; it lost them all during maturation in the marrow, which leaves room for hemoglobin, the iron containing protein that fills its cytoplasm and stains it pink with eosin. Without mitochondria it makes ATP only by glycolysis, and it uses the pentose phosphate pathway to protect itself from oxidative damage.\n\nIts biconcave shape gives a large surface for gas exchange, and its membrane is held by a flexible skeleton of spectrin, ankyrin and band 3 that lets it fold through capillaries and splenic slits narrower than itself. A red cell lives about 120 days before macrophages in the spleen remove it. Size, color and shape changes on the smear point to disease: small pale cells suggest iron deficiency, large oval cells B12 or folate deficiency, and spheres without central pallor hereditary spherocytosis.",
+      "description": "The red blood cell, or erythrocyte, is the most common cell on any blood smear, about 5 million per microliter. A mature red blood cell has no nucleus, no mitochondria and no ribosomes; it lost them all during maturation in the marrow, which leaves room for hemoglobin, the iron containing protein that fills its cytoplasm and stains it pink with eosin. Without mitochondria it makes ATP only by glycolysis, and it uses the pentose phosphate pathway to protect itself from oxidative damage.\n\nIts biconcave shape gives a large surface for gas exchange, and its membrane is held by a flexible skeleton of spectrin, ankyrin and band 3 that lets it fold through capillaries and splenic slits narrower than itself. A red blood cell lives about 120 days before macrophages in the spleen remove it. Size, color and shape changes on the smear point to disease: small pale cells suggest iron deficiency, large oval cells B12 or folate deficiency, and spheres without central pallor hereditary spherocytosis.",
       "instances": [
         [0.8983, 0.4882, 0.0101, 0.0082],
         [0.1489, 0.6125, 0.0077, 0.0106],
@@ -13181,7 +13181,7 @@
     },
     {
       "id": "reticulocyte",
-      "group": "Red cells",
+      "group": "Red blood cells",
       "label": "Reticulocyte",
       "box": [0.36864, 0.40057, 0.00739, 0.00739],
       "outline": [
@@ -13380,13 +13380,13 @@
           ]
         ]
       ],
-      "part_of": "Red cell line; the newest red cells, just released from the marrow.",
-      "identify": "Slightly larger than a mature red cell and a little blue-gray (polychromatophilic) on Wright stain, often without a clear central pallor. A supravital stain shows the leftover ribosomal RNA as a blue mesh.",
-      "function": "Young red cell that still has ribosomes for a day or so in the blood. The count tells you whether the marrow is answering anemia (high) or not (low).",
+      "part_of": "Red blood cell line; the newest red blood cells, just released from the marrow.",
+      "identify": "Slightly larger than a mature red blood cell and a little blue-gray (polychromatophilic) on Wright stain, often without a clear central pallor. A supravital stain shows the leftover ribosomal RNA as a blue mesh.",
+      "function": "Young red blood cell that still has ribosomes for a day or so in the blood. The count tells you whether the marrow is answering anemia (high) or not (low).",
       "examples": [],
       "confidence": "faculty label",
       "source_note": "Aperio 5 faculty label at (42864, 22250)",
-      "description": "A reticulocyte is a newly formed red cell that has just lost its nucleus and left the marrow. It still contains some ribosomes and leftover RNA, so on a Wright-stained smear it looks slightly larger than a mature red cell and faintly blue-gray, a color called polychromasia. With a supravital stain such as new methylene blue, the RNA precipitates into a dark blue network, or reticulum, which gives the cell its name.\n\nReticulocytes spend about one day maturing in the marrow and one more in the blood, where they lose their remaining RNA and shrink into mature red cells; the spleen helps remodel their membrane. Normally they are about 1 percent of red cells. The reticulocyte count is the best quick test of whether the marrow is responding to anemia: it rises after bleeding, during hemolysis, or once iron, B12 or folate is replaced, and it stays low when the marrow itself fails, as in aplastic anemia or kidney disease with too little erythropoietin."
+      "description": "A reticulocyte is a newly formed red blood cell that has just lost its nucleus and left the marrow. It still contains some ribosomes and leftover RNA, so on a Wright-stained smear it looks slightly larger than a mature red blood cell and faintly blue-gray, a color called polychromasia. With a supravital stain such as new methylene blue, the RNA precipitates into a dark blue network, or reticulum, which gives the cell its name.\n\nReticulocytes spend about one day maturing in the marrow and one more in the blood, where they lose their remaining RNA and shrink into mature red blood cells; the spleen helps remodel their membrane. Normally they are about 1 percent of red blood cells. The reticulocyte count is the best quick test of whether the marrow is responding to anemia: it rises after bleeding, during hemolysis, or once iron, B12 or folate is replaced, and it stays low when the marrow itself fails, as in aplastic anemia or kidney disease with too little erythropoietin."
     },
     {
       "id": "platelet",
@@ -13590,7 +13590,7 @@
         ]
       ],
       "part_of": "The formed elements of blood; fragments of megakaryocyte cytoplasm.",
-      "identify": "Tiny purple fragment, 2 to 3 micrometers, no nucleus, with a granular purple center (granulomere) and a paler rim (hyalomere). Often sits in small clumps between red cells.",
+      "identify": "Tiny purple fragment, 2 to 3 micrometers, no nucleus, with a granular purple center (granulomere) and a paler rim (hyalomere). Often sits in small clumps between red blood cells.",
       "function": "Plugs a damaged vessel: it sticks to exposed collagen through von Willebrand factor, releases its granules, and gives the surface on which the clotting cascade runs.",
       "examples": [
         {
@@ -15973,7 +15973,7 @@
         ]
       ],
       "part_of": "White blood cells, agranulocyte line (B cells, T cells, NK cells).",
-      "identify": "Small lymphocyte about the size of a red cell to a little larger: a round, dense, dark nucleus that fills most of the cell, with a thin rim of sky-blue cytoplasm.",
+      "identify": "Small lymphocyte about the size of a red blood cell to a little larger: a round, dense, dark nucleus that fills most of the cell, with a thin rim of sky-blue cytoplasm.",
       "function": "Adaptive immunity: B cells make antibody, T cells help or kill. On a smear you cannot tell B from T cells by looks alone.",
       "examples": [
         {
@@ -16178,7 +16178,7 @@
       ],
       "confidence": "faculty label",
       "source_note": "Aperio 5 faculty label at (42008, 16070); Aperio 5 faculty label at (30593, 28999)",
-      "description": "Lymphocytes are the second most common white cell in adult blood, about 20 to 40 percent, and the most common in young children. Most on a smear are small lymphocytes, about 7 to 9 micrometers, with a round, dark nucleus of dense chromatin that fills almost the whole cell and a thin rim of light blue cytoplasm. Larger lymphocytes with more cytoplasm are also normal.\n\nThe group includes B cells, which make antibody and become plasma cells; T cells, helper and cytotoxic, which coordinate immunity and kill infected cells; and NK cells, which kill without prior sensitization. On H&E or Wright stain these look alike; flow cytometry using surface markers such as CD19, CD3, CD4 and CD8 tells them apart. Unlike other white cells, many lymphocytes live for months to years and recirculate between blood, lymph nodes and spleen. Reactive or atypical lymphocytes, large with abundant blue cytoplasm that scallops around red cells, are typical of viral infections like infectious mononucleosis; a high count of small mature lymphocytes in an older adult suggests chronic lymphocytic leukemia."
+      "description": "Lymphocytes are the second most common white cell in adult blood, about 20 to 40 percent, and the most common in young children. Most on a smear are small lymphocytes, about 7 to 9 micrometers, with a round, dark nucleus of dense chromatin that fills almost the whole cell and a thin rim of light blue cytoplasm. Larger lymphocytes with more cytoplasm are also normal.\n\nThe group includes B cells, which make antibody and become plasma cells; T cells, helper and cytotoxic, which coordinate immunity and kill infected cells; and NK cells, which kill without prior sensitization. On H&E or Wright stain these look alike; flow cytometry using surface markers such as CD19, CD3, CD4 and CD8 tells them apart. Unlike other white cells, many lymphocytes live for months to years and recirculate between blood, lymph nodes and spleen. Reactive or atypical lymphocytes, large with abundant blue cytoplasm that scallops around red blood cells, are typical of viral infections like infectious mononucleosis; a high count of small mature lymphocytes in an older adult suggests chronic lymphocytic leukemia."
     },
     {
       "id": "large-granular-lymphocyte",
